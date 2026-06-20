@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi👋, I'm Sowmittro Singha
+## CSE Student | Aspiring Software Engineer | Learning, Building & Growing
 <!--
 **sowmittro/sowmittro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
